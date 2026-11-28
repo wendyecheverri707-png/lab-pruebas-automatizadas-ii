@@ -16,6 +16,8 @@
 | # | Nombre completo |
 |---|-----------------|
 | 1 | Wendy Tatiana Echeverri Henao
+| 2 | Leidy Tatiana Tuberquia
+| 3 | José David Villa
 
 ---
 
